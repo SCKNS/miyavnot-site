@@ -140,6 +140,31 @@ a:focus-visible {
   text-decoration: none;
 }
 
+/* Lisans sayfası: açılır paket satırları */
+summary {
+  min-height: 44px;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+summary:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+pre {
+  margin: 0.25rem 0 0.75rem;
+  padding: 0.75rem;
+  background: var(--oat);
+  border-radius: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 footer {
   margin-top: 2.5rem;
   color: var(--ink-soft);
